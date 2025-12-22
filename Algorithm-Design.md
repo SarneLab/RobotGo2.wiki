@@ -2,7 +2,7 @@
 
 The high-level decision logic is implemented as a three-state finite state machine (FSM).  
 The FSM consumes two primary inputs:
-1) the latest UWB remote state (distance / orientation / buttons), and  
+1) the latest UWB remote state (distance / orientation / buttons)
 2) a stabilized visual target estimate produced by the vision pipeline (YOLO detections + TargetLock).
 
 The FSM updates a shared behavior state that is later consumed by the motion controller.
