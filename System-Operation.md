@@ -10,6 +10,7 @@ Upon startup, the system initializes all hardware and software components, inclu
 - Motion and obstacle-avoidance clients
 - Camera input and vision pipeline
 - Shared behavior state and control threads
+- Initialization of a WebRTC server supporting voice-based gesture activation
 
 Once initialization is complete, the system enters the default FOLLOW state.
 
