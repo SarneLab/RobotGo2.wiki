@@ -43,7 +43,8 @@ Navigate to your home directory and install the necessary tools:
 
 ### 4. Run the Project
 Navigate to your project directory and execute the script:
-`python yollo_follow.py`
+
+`python yolo_follow.py`
 
 ---
 
@@ -58,8 +59,8 @@ Navigate to your project directory and execute the script:
 1. Open **VS Code** and ensure the **Remote-SSH** extension is installed.
 2. Open the Command Palette (Ctrl + Shift + P) and select **Remote-SSH: Add New SSH Host**.
 3. Enter the SSH address based on your connection:
-   * **Wi-Fi:** [unitree@10.42.0.1](mailto:unitree@10.42.0.1)
-   * **Ethernet:** [unitree@192.168.123.18](mailto:unitree@192.168.123.18)
+   * **Wi-Fi:** unitree@10.42.0.1
+   * **Ethernet:** unitree@192.168.123.18
 4. Connect and enter the default password: 123
 5. If prompted to choose a ROS version, select **foxy**.
 
@@ -68,5 +69,9 @@ Navigate to your project directory and execute the script:
 
 1. Use VS Code to open the project folder on the robot.
 2. Run your script directly from the integrated terminal:
+
 `python yolo_follow.py`
 
+---
+
+For further explanations and comprehensive technical details, please refer to the full manual: [Unitree Go2 Technical Guide](https://docs.google.com/document/d/14_qHkVyDAV9-awSuEr1Pa4G2HZZrMQGCJ11ud12n6Hk/edit?usp=sharing).
