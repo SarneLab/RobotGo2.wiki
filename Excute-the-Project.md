@@ -43,7 +43,7 @@ Navigate to your home directory and install the necessary tools:
 
 ### 4. Run the Project
 Navigate to your project directory and execute the script:
-`python <project_name>.py`
+`python yollo_follow.py`
 
 ---
 
@@ -68,4 +68,5 @@ Navigate to your project directory and execute the script:
 
 1. Use VS Code to open the project folder on the robot.
 2. Run your script directly from the integrated terminal:
-`python <project_name>.py`
+`python yolo_follow.py`
+
