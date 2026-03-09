@@ -17,7 +17,9 @@ This guide covers the setup and execution process for the Unitree Go2 project, i
 
 ### 2. Environment & Dependencies
 Create and activate a virtual environment to isolate the project:
+
 `python3 -m venv my_venv`
+
 `source my_venv/bin/activate`
 
 Ensure you have the required dependencies installed:
@@ -28,6 +30,7 @@ Ensure you have the required dependencies installed:
 
 ### 3. Unitree SDK Installation
 Navigate to your home directory and install the necessary tools:
+
 `cd ~`
 
 `sudo apt install python3-pip`
