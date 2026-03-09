@@ -29,9 +29,13 @@ Ensure you have the required dependencies installed:
 ### 3. Unitree SDK Installation
 Navigate to your home directory and install the necessary tools:
 `cd ~`
+
 `sudo apt install python3-pip`
+
 `git clone [https://github.com/unitreerobotics/unitree_sdk2_python.git](https://github.com/unitreerobotics/unitree_sdk2_python.git)`
+
 `cd unitree_sdk2_python`
+
 `pip3 install -e .`
 
 ### 4. Run the Project
