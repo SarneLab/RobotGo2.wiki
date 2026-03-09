@@ -6,19 +6,16 @@ The project implements a behavior-based control system for the Unitree Go2 robot
 
 ## How to Navigate This Wiki
 
-- **System Architecture**  
-  Describes the overall system structure, data flow, and separation between perception, decision-making, and execution.
+- **System Architecture** Describes the overall system structure, data flow, and separation between perception, decision-making, and execution.
 
-- **Algorithm Design**  
-  Explains the core behavioral logic, including the finite state machine (FOLLOW / APPROACH / HOLD), control strategies, and stabilization mechanisms.
+- **Algorithm Design** Explains the core behavioral logic, including the finite state machine (FOLLOW / APPROACH / HOLD), control strategies, and stabilization mechanisms.
 
-- **System Operation**  
-  Covers how the system runs in practice, including initialization, runtime execution, and shutdown behavior.
+- **System Operation** Covers how the system runs in practice, including initialization, runtime execution, and shutdown behavior.
 
-- **Limitations**  
-  Discusses known constraints and design trade-offs of the current implementation.
+- **Execution Instructions** Covers the setup and execution process for the Unitree Go2 project, including remote control via Ethernet and onboard execution.
 
-- **Future Work**  
-  Outlines potential extensions and improvements enabled by the existing architecture.
+- **Limitations** Discusses known constraints and design trade-offs of the current implementation.
+
+- **Future Work** Outlines potential extensions and improvements enabled by the existing architecture.
 
 This wiki is intended to complement the project README by providing deeper technical insight into the system’s design and behavior.
