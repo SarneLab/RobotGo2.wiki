@@ -74,6 +74,4 @@ Navigate to your project directory and execute the script:
 
 ---
 
-For further explanations and comprehensive technical details, please refer to the full manual:
-
-[Unitree Go2 Technical Guide](https://docs.google.com/document/d/14_qHkVyDAV9-awSuEr1Pa4G2HZZrMQGCJ11ud12n6Hk/edit?usp=sharing).
+For further explanations and comprehensive technical details, please refer to the full manual: [Unitree Go2 Technical Guide](https://docs.google.com/document/d/14_qHkVyDAV9-awSuEr1Pa4G2HZZrMQGCJ11ud12n6Hk/edit?usp=sharing).
