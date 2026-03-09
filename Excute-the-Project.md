@@ -35,7 +35,7 @@ Navigate to your home directory and install the necessary tools:
 
 `sudo apt install python3-pip`
 
-`git clone [https://github.com/unitreerobotics/unitree_sdk2_python.git](https://github.com/unitreerobotics/unitree_sdk2_python.git)`
+`git clone https://github.com/unitreerobotics/unitree_sdk2_python.git`
 
 `cd unitree_sdk2_python`
 
